@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mapa de Transporte Público de Porto Alegre</title>
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-MdFN0p9aB+EMO+s2cMjZdR+qV40lhEKPr3ovPaGJnYDbvK2uNlnmH/87Ykw+JgURyH29lLutvxaLDA2CMd5Vug==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div id="map" role="region" aria-label="Mapa interativo de mobilidade urbana"></div>
+
+    <div id="loading" class="hidden">
+        <span class="spinner" aria-hidden="true"></span>
+        <p id="loading-message">Carregando dados oficiais...</p>
+    </div>
+
+    <div id="legend">
+        <div class="legend-entry">
+            <i class="fa-solid fa-bus-simple legend-icon bus" aria-hidden="true"></i>
+            <span>Ônibus</span>
+        </div>
+        <div class="legend-entry">
+            <i class="fa-solid fa-train-subway legend-icon train" aria-hidden="true"></i>
+            <span>Trens</span>
+        </div>
+        <div class="legend-entry">
+            <i class="fa-solid fa-bicycle legend-icon bike" aria-hidden="true"></i>
+            <span>Bike Itaú</span>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/fflate@0.8.2/umd/index.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
